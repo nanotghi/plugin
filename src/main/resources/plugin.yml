@@ -1,0 +1,14 @@
+name: MyPlugin
+version: '${version}'
+main: io.github.nanotghi.myplugin.MyPlugin
+api-version: '1.21'
+description: Paper 1.21 플러그인 기본 뼈대
+commands:
+  hello:
+    description: 인사 메시지를 보냅니다.
+    usage: /<command>
+    permission: myplugin.hello
+permissions:
+  myplugin.hello:
+    description: /hello 명령어 사용 권한
+    default: true

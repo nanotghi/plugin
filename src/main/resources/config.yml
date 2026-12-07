@@ -1,0 +1,4 @@
+# MyPlugin 설정 파일
+# 메시지는 MiniMessage 형식을 사용합니다. (https://docs.advntr.dev/minimessage/format.html)
+messages:
+  hello: "<green>안녕하세요, <yellow><player></yellow>님!</green>"
